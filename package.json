@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@forge/api": "^8.6.1",
+    "@forge/bridge": "^7.5.1",
+    "@forge/react": "^12.6.2",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.3.1"
+  },
+  "description": "Handoff Lens — Jira handoff readiness scoring and MCP tools for Codegeist 2026",
+  "devDependencies": {
+    "@forge/cli": "^13.3.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "handoff-lens",
+  "private": true,
+  "scripts": {
+    "deploy": "forge deploy",
+    "install-app": "forge install",
+    "lint": "forge lint",
+    "test": "node --test test/analysis.test.js"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
